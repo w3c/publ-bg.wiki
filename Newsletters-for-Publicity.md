@@ -6,7 +6,7 @@
 
 |  Publication  | URL | Langauge |
 |:-------------:|:-------------:|:------------:|
-| epubsecrets  | ([http://epubsecrets.com/](http://epubsecrets.com/) | English |
+| epubsecrets  | [http://epubsecrets.com/](http://epubsecrets.com/) | English |
 |   |  |  |
 |   |  |  |
 |   |  |  |
