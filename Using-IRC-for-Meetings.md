@@ -1,0 +1,66 @@
+# Using IRC for Meetings
+
+## Setting up a meeting
+
+#### 1. Invite zakim and rrsagent to the meeting. 
+
+zakim manages the queue, among other things, and rrsagent allows the creation of minutes. 
+
+In the #pbg channel, type:
+```
+/invite Zakim #pbg
+/invite RRSAgent #pbg
+
+```
+#### 2. Tell RRSAgent about the meeting
+
+This allows the information to be automatically added to the minutes.
+
+```
+Meeting: Publishing Business Group Telecon
+Date: 15 May 2019
+Chair: Luc Audrain
+```
+
+#### 3. Find a scribe. 
+
+The scribe then tells rrsagent that they are the scribe by typing
+
+```
+scribenick: Bill_Kasdorf
+
+```
+
+#### 4. Tell rrsagent that you're attending the meeting. 
+
+All attendees should type `present+` in IRC. 
+
+#### 5. Queue management
+
+To get on the queue, type `q+.` 
+To leave the queue, type `q-`. 
+To acknowledge the speaker, type `ack [ircname]` to remove them from the queue. 
+
+#### 6. Draft Minutes
+
+At the end of the meeting, someone needs to tell rrsagent to draft minutes:
+
+```
+rrsagent, draft minutes
+rrsagent, make logs public
+```
+
+Sometimes those commands need to be repeated before the minutes are available. 
+
+#### 7. rrsagent and zakim will eventually leave the channel on their own, but you can dismiss them:
+
+```
+zakim, bye
+rrsagent, bye
+```
+
+## For more information
+
+[zakim](https://www.w3.org/2001/12/zakim-irc-bot.html)
+
+[rrsagent]()
