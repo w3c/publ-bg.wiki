@@ -12,7 +12,7 @@ In the #pbg channel, type:
 /invite RRSAgent #pbg
 
 ```
-#### 2. Tell RRSAgent about the meeting
+#### 2. Tell rrsagent about the meeting
 
 This allows the information to be automatically added to the minutes.
 
@@ -22,7 +22,13 @@ Date: 15 May 2019
 Chair: Luc Audrain
 ```
 
-#### 3. Find a scribe. 
+#### 3. Find a scribe
+
+If no one volunteers, zakim can randomly choose a scribe:
+
+```
+zakim, pick a victim
+```
 
 The scribe then tells rrsagent that they are the scribe by typing
 
@@ -31,7 +37,7 @@ scribenick: Bill_Kasdorf
 
 ```
 
-#### 4. Tell rrsagent that you're attending the meeting. 
+#### 4. Documenting attendence 
 
 All attendees should type `present+` in IRC. 
 
@@ -41,7 +47,7 @@ To get on the queue, type `q+.`
 To leave the queue, type `q-`. 
 To acknowledge the speaker, type `ack [ircname]` to remove them from the queue. 
 
-#### 6. Draft Minutes
+#### 6. Draft minutes
 
 At the end of the meeting, someone needs to tell rrsagent to draft minutes:
 
@@ -52,7 +58,9 @@ rrsagent, make logs public
 
 Sometimes those commands need to be repeated before the minutes are available. 
 
-#### 7. rrsagent and zakim will eventually leave the channel on their own, but you can dismiss them:
+#### 7. Ending the meeting
+
+rrsagent and zakim will eventually leave the channel on their own, but you can dismiss them:
 
 ```
 zakim, bye
