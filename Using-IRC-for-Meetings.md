@@ -37,11 +37,11 @@ scribenick: Bill_Kasdorf
 
 ```
 
-#### 4. Documenting attendence 
+#### 4. Document attendence 
 
 All attendees should type `present+` in IRC. 
 
-#### 5. Queue management
+#### 5. Manage the queue
 
 To get on the queue, type `q+.` 
 To leave the queue, type `q-`. 
@@ -58,7 +58,7 @@ rrsagent, make logs public
 
 Sometimes those commands need to be repeated before the minutes are available. 
 
-#### 7. Ending the meeting
+#### 7. End the meeting
 
 rrsagent and zakim will eventually leave the channel on their own, but you can dismiss them:
 
@@ -71,4 +71,4 @@ rrsagent, bye
 
 [zakim](https://www.w3.org/2001/12/zakim-irc-bot.html)
 
-[rrsagent]()
+[rrsagent](http://www.w3.org/2002/03/RRSAgent)
