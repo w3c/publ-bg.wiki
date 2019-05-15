@@ -1,6 +1,4 @@
-# Using IRC for Meetings
-
-## Setting up a meeting
+## Set up the meeting
 
 #### 1. Invite zakim and rrsagent to the meeting. 
 
@@ -41,11 +39,15 @@ scribenick: Bill_Kasdorf
 
 All attendees should type `present+` in IRC. 
 
+## During the meeting
+
 #### 5. Manage the queue
 
 To get on the queue, type `q+.` 
 To leave the queue, type `q-`. 
 To acknowledge the speaker, type `ack [ircname]` to remove them from the queue. 
+
+## After the meeting
 
 #### 6. Draft minutes
 
